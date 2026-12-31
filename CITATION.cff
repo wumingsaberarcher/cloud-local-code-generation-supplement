@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite the preprint below."
+title: "Cloud–local code generation: supplementary data and result checks"
+type: software
+authors:
+  - family-names: Tang
+    given-names: Kangbo
+  - family-names: Li
+    given-names: Tiancheng
+repository-code: "https://github.com/wumingsaberarcher/cloud-local-code-generation-supplement"
+preferred-citation:
+  type: article
+  title: "Within-Task Cloud and Local Division Reduces Cloud Tokens and Cost in Code Generation"
+  authors:
+    - family-names: Tang
+      given-names: Kangbo
+    - family-names: Li
+      given-names: Tiancheng
+  year: 2026
+  url: "https://www.preprints.org/manuscript/202612.3487"
